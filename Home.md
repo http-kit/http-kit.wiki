@@ -1,3 +1,8 @@
-Welcome to the http-kit **community wiki**!
+See the menu to the right for content 👉
 
-Additions and improvements welcome, please feel free to contribute :-)
+# Contributions welcome
+
+**PRs very welcome** to help improve this documentation!  
+See the [wiki](../tree/master/wiki) folder in the main repo for the relevant files.
+
+\- [Peter Taoussanis](https://www.taoensso.com)
